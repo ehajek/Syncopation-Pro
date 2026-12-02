@@ -11,10 +11,95 @@ for again.
 
 ---
 
-## 1.4 · Raffeimentó — Hi-Res Audio, no subscription (in development)
+## Syncopation for iPhone/iPad 1.1.1 — in the car, and by voice
 
-Not released yet; this entry is the draft of what 1.4 carries, kept in step
-with the build.
+| Edition | Status |
+|---|---|
+| **iPhone/iPad 1.1.1** | **[App Store](https://apps.apple.com/app/syncopation/id6826001037) — released November 27, 2026.** Free, with nothing to buy inside it. |
+
+### Added
+
+- **CarPlay.** Four tabs on the car's screen: Home, Up Next, Playlists and
+  Library. Full Library Shuffle in one tap, the artists and albums played
+  lately, the queue with its covers, and every artist by name.
+- **Siri.** Ask for an artist, an album, a song, a playlist, a podcast or an
+  audiobook “in Syncopation”, hands-free. Syncopation tells Siri about the
+  library only if you allow it, and Settings says exactly what it is told.
+- **Now Playing on iOS 27** moves to Apple's newest framework: the song takes
+  its place in the Dynamic Island, and shows on an Apple TV when you AirPlay
+  to it.
+- Settings can reset what was played lately, and the podcast and audiobook
+  bookmarks.
+
+### Repaired
+
+- Bluetooth headphones no longer stop and start every second: Syncopation
+  keeps enough music ahead for the headphones' own delay.
+
+---
+
+## 1.4.1 · Syncopation Pro (Classic) — the same app, a new name
+
+| Edition | Status |
+|---|---|
+| **Pro (Classic) 1.4.1** | **[Mac App Store](https://apps.apple.com/app/syncopation-pro-classic/id6800440498) — released November 12, 2026.** A point release to 1.4. |
+| **CE** | Pro-only; CE stays at 1.2.2. |
+
+Syncopation Pro is now Syncopation Pro (Classic): the edition for Intel Macs,
+and Apple silicon too. The same app at the same price ($19.99, once), native
+on both chips, macOS Ventura and later.
+
+### Added
+
+- The newer window design, in the original aubergine, with the original icon.
+- **Sync Source** sits beside **Destination**, so the sync line reads the way
+  you'd say it.
+- Drag an album from the shelf onto a playlist.
+- The playlist drawer stays open while you move between Biblio, Cair and
+  Auditoré; its X closes it.
+
+### Cair
+
+- Music bought from a store is taken at its word.
+- Everything else is checked again with each update — the song and its
+  album — so a better Cair puts right what an older one got wrong.
+- A title that doesn't match its song, or a misspelled one, is corrected
+  where it sits. Your own labels stay.
+- One folder, one album name. Another edition's track order never renumbers
+  your files.
+- Every song Cair would remove waits for a click. Cair's own leftovers clear
+  themselves.
+- **Settings → Cair → Reset Identification** starts every answer fresh.
+
+---
+
+## Syncopation for iPhone/iPad 1.0.1 — the first one for the pocket
+
+| Edition | Status |
+|---|---|
+| **iPhone/iPad 1.0.1** | **[App Store](https://apps.apple.com/app/syncopation/id6826001037) — released November 10, 2026.** Free, with nothing to buy inside it. |
+
+- **Played as it is.** Every audio format, resolution intact. A badge on every
+  song says what you are hearing: purple for hi-res, pink for CD quality,
+  green for lossy or anything changed on the way out. A USB-C DAC shows what
+  it actually gets.
+- **Find it, queue it, shake it.** Slide the controls at the foot of the
+  screen one way to search everything, the other way for Quick Shuffle: the
+  library, shuffled, in one tap. Up Next shows what is coming. Shook to
+  Shuffle is a setting, and it can stay off.
+- **Auditoré** came along: ten bands, parametric, the Harman Curve, and
+  leveling that plays every song at one loudness.
+- **What it needs.** The music arrives over Syncolink, from Syncopation Pro
+  on a Mac with Apple silicon.
+
+---
+
+## 1.4 · Raffeimentó — Hi-Res Audio, no subscription
+
+| Edition | Status |
+|---|---|
+| **Pro 1.4** | **[Mac App Store](https://apps.apple.com/app/syncopation-pro-classic/id6800440498) — released November 3, 2026.** |
+| **CE** | Pro-only; CE stays at 1.2.2. |
 
 - **Hi-Res Audio, named.** 24-bit files at 96 or 192 kHz play in the app,
   show their resolution in Get Info, and copy to cards and players byte for

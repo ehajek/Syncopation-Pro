@@ -16,7 +16,8 @@ in the way. Hi-res plays in the app and copies to cards and players byte
 for byte; an iPod gets the 16-bit, 44.1 or 48 kHz copy it was built for.
 
 > This repository is the **support and documentation home** for Syncopation
-> Pro. The application itself is proprietary and its source code is not
+> Pro, on the Mac App Store as **Syncopation Pro (Classic)** since 1.4.1. The
+> application itself is proprietary and its source code is not
 > published here. For the free, open-source edition, see the
 > [Syncopation Community Edition](https://github.com/ehajek/Syncopation-Community-Edition).
 
@@ -244,11 +245,18 @@ costs nothing already copied, and the next sync carries on from there.
 
 ## Status
 
-Version 1.3.1 is [on the Mac App Store](https://apps.apple.com/app/syncopation-pro/id6800440498),
-released October 22, 2026: one Cover Flow cover per album on the iPod classic,
-and Synco-cair deciding the album rather than the song. It follows 1.3
-"Shufflé" — the iPod shuffle (4th generation), Rockbox players as MP3 Players,
-and one audio converter for every iPod — released September 21, 2026.
+Version 1.4.1 is on the Mac App Store as
+[Syncopation Pro (Classic)](https://apps.apple.com/app/syncopation-pro-classic/id6800440498),
+released November 12, 2026: the same app under a new name, native on Intel
+and Apple silicon, macOS Ventura and later, with Cair checking every song and
+album again at each update. It follows 1.4 "Raffeimentó" — Hi-Res Audio named,
+Auditoré's ten bands and presets, Mini Player Mode and the whole window from
+the keyboard — released November 3, 2026.
+
+Syncopation for iPhone/iPad is
+[on the App Store](https://apps.apple.com/app/syncopation/id6826001037), free:
+version 1.1.1, with CarPlay and Siri, released November 27, 2026.
+
 The running bulletin board, with an RSS feed:
 [synco.uno/dispatches](https://synco.uno/dispatches).
 
