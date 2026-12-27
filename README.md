@@ -238,6 +238,9 @@ costs nothing already copied, and the next sync carries on from there.
 - **Questions and bug reports:** [open an issue](../../issues) in this
   repository.
 - **What changed in each version:** [RELEASES.md](RELEASES.md).
+- **Syncopation for Android:** [docs/ANDROID.md](docs/ANDROID.md) is its guide:
+  joining the test, pairing, syncing, and what to check when the phone does
+  not show up. Its privacy policy is [PRIVACY-ANDROID.md](PRIVACY-ANDROID.md).
 - **How it works under the hood:**
   [docs/TECHNICAL.md](docs/TECHNICAL.md) — the full technical reference for
   the iPod support: device detection, the iTunesDB format, checksums, and
@@ -256,6 +259,11 @@ the keyboard — released November 3, 2026.
 Syncopation for iPhone/iPad is
 [on the App Store](https://apps.apple.com/app/syncopation/id6826001037), free:
 version 1.1.1, with CarPlay and Siri, released November 27, 2026.
+
+Syncopation for Android is in closed testing on Google Play. The first test
+version, 1.0, was sent to Google for review on December 27, 2026. It is free,
+and it is not open to everyone yet. Its guide is
+[docs/ANDROID.md](docs/ANDROID.md).
 
 The running bulletin board, with an RSS feed:
 [synco.uno/dispatches](https://synco.uno/dispatches).
