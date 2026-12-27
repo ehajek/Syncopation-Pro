@@ -1,7 +1,8 @@
 # Syncopation — Privacy Policy
 
-This policy covers every Syncopation app: Syncopation Pro and Syncopation Pro
-(Classic) for the Mac, and Syncopation for iPhone/iPad.
+This policy covers Syncopation Pro and Syncopation Pro (Classic) for the Mac,
+and Syncopation for iPhone/iPad. Syncopation for Android has its own page:
+[PRIVACY-ANDROID.md](PRIVACY-ANDROID.md).
 
 **Syncopation collects no data. None.**
 
@@ -52,4 +53,4 @@ rather the Mac app never touch the network at all, flip the switch.
 Questions: open an issue at
 https://github.com/ehajek/Syncopation-Pro/issues
 
-*Last updated: 2 December 2026.*
+*Last updated: 27 December 2026.*
