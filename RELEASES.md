@@ -11,6 +11,30 @@ for again.
 
 ---
 
+## 2.0 · Syncolink — a new app, a new colour
+
+| Edition | Status |
+|---|---|
+| **Pro 2.0** | **[Mac App Store](https://apps.apple.com/app/syncopation-pro/id6830285518) — released December 27, 2026.** $24.99, once, with three days to try Pro first. |
+| **Pro (Classic)** | Stays at 1.4.1, $19.99, once. It does not send to iPhone/iPad. |
+
+A new Mac app in a new colour, Synco Violet. Optimized for Apple silicon, on
+macOS 26 and later.
+
+- **Syncolink.** Syncolink replicates your Syncopation Pro Music Library to
+  Syncopation, our free app for iPhone/iPad. Pair once. Then the whole
+  library or one playlist, the same way your iPod gets it. Every song is
+  checked on arrival, and a sync that stops picks up where it left off.
+- **SyncoSpot.** A podcast or audiobook picks up where it stopped, Mac or
+  phone. Your place travels when you sync.
+- **The price, plainly.** $24.99, once. Try every Pro feature free for 3 days
+  first. Pay once; no subscription, ever.
+- **CE, reassigned.** Without Pro the app keeps what CE did: the four modes;
+  SD cards, players and folders; the iPod basics. We call it the visitor
+  pass.
+
+---
+
 ## Syncopation for iPhone/iPad 1.1.1 — in the car, and by voice
 
 | Edition | Status |

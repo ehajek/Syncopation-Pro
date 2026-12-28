@@ -16,8 +16,9 @@ in the way. Hi-res plays in the app and copies to cards and players byte
 for byte; an iPod gets the 16-bit, 44.1 or 48 kHz copy it was built for.
 
 > This repository is the **support and documentation home** for Syncopation
-> Pro, on the Mac App Store as **Syncopation Pro (Classic)** since 1.4.1. The
-> application itself is proprietary and its source code is not
+> Pro. Two editions are on the Mac App Store: **Syncopation Pro** 2.0, for
+> Apple silicon, and **Syncopation Pro (Classic)**, for Intel Macs and Apple
+> silicon. The application itself is proprietary and its source code is not
 > published here. For the free, open-source edition, see the
 > [Syncopation Community Edition](https://github.com/ehajek/Syncopation-Community-Edition).
 
@@ -247,6 +248,13 @@ costs nothing already copied, and the next sync carries on from there.
   what these devices really play.
 
 ## Status
+
+Version 2.0 "Syncolink" is on the Mac App Store as
+[Syncopation Pro](https://apps.apple.com/app/syncopation-pro/id6830285518),
+released December 27, 2026: a new app in a new colour, optimized for Apple
+silicon, on macOS 26 and later. Syncolink replicates its Music Library to
+Syncopation for iPhone/iPad over your own Wi-Fi. $24.99, once, with three days
+to try every Pro feature first.
 
 Version 1.4.1 is on the Mac App Store as
 [Syncopation Pro (Classic)](https://apps.apple.com/app/syncopation-pro-classic/id6800440498),
